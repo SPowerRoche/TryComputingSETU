@@ -1,3 +1,3 @@
-Programming
+Programming AI
 
-Using code to draw Shapes
+Using code to make decisions

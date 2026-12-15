@@ -1,5 +1,0 @@
-# Lecturer notes
-
-Allow 60 minutes including the playground. Install Processing 4 (Java mode) and test the starter sketch on lab machines beforehand. Distribute the six Markdown files and the entire TrainYourAI folder. Students type the short examples in Labs 1–2 and use the supplied starter in Lab 3. Pair students if necessary. The Processing sketch has been reviewed but not executed in the IDE.
-
-Lab 1: original rule requires both inputs; changed rule requires either. Lab 2: weights 1 and 1 with bias -2 require both. Warmth-only challenge: weights 1 and 2, bias -2. Lab 3: learning rate zero prevents updates; accuracy is measured on separate test examples, and need not improve monotonically. Avoid using test accuracy to repeatedly tune a real model; a separate validation set would be appropriate. The grey line is the target, not the learned boundary. Lab 4 is deliberately generic because the colleague's playground interface was not supplied. Check its controls and supported datasets before teaching.

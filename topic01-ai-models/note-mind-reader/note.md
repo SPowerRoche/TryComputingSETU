@@ -8,7 +8,7 @@ digits from 0 to 9.
 
 ## Launch the experiment
 
-[Open Mind Reader](archive/Mind-Reader.zip)
+[Open Mind Reader](archive/Mind-Reader.html)
 
 If the link downloads the application, open the downloaded HTML file in
 Chrome or Edge. If Tutors does not serve HTML attachments, your lecturer
